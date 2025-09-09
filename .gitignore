@@ -1,0 +1,20 @@
+
+# Ignore node packages
+node_modules/
+ExpressJS/node_modules/
+Node
+node_modules
+Npm and Tools/node_modules/
+Practice Set/node_modules/
+Practice Set 2/node_modules/
+
+
+# Ignore local env files
+.env
+
+# OS cruft
+.DS_Store
+Thumbs.db
+
+# Ignore your Airbnb folder entirely
+Airbnb
